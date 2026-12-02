@@ -6,6 +6,19 @@ Chiaki is independent. NokoCord is not affiliated with Discord.
 
 Maintainer contact: [shiikatan@proton.me](mailto:shiikatan@proton.me).
 
+## Editions
+
+This branch is **Maomao**, the main, recommended edition of NokoCord, maintained by
+Shiikatan. [Chiaki](https://github.com/shiikatan/NokoCord/tree/chiaki) is an
+alternative edition maintained by Millx. Both editions use the NokoCord name, but
+they have separate bundle identifiers, containers, preferences, installed Tans,
+and Discord sessions. Changes do not automatically flow between them.
+
+Chiaki is an older, experimental edition. Its last update was in September 2026,
+and it was vibe-coded with DeepSeek. It is less polished than Maomao, so Maomao
+is recommended. Published packages and checksums for both editions are on the
+[Releases page](https://github.com/shiikatan/NokoCord/releases).
+
 ## Install and update
 
 Maomao M2.6.1 requires Apple Silicon and macOS 26.6 or later. Release downloads
