@@ -6,6 +6,8 @@ It is not made by, or affiliated with, Discord.
 
 Maintainer contact: [shiikatan@proton.me](mailto:shiikatan@proton.me).
 
+> **Status:** No updates will occur until Discord Phoenix is out for web.
+
 ## Editions
 
 This branch is **Maomao**, the main edition. Shiikatan makes it, and it is the
